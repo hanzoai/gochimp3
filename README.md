@@ -1,6 +1,9 @@
 <p align="center"><img src=".github/hero.svg" alt="gochimp3" width="880"></p>
 
 # gochimp3
+
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/gochimp3&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/gochimp3&ref=main&action=edit)
+
 [![GoDoc][godoc-img]][godoc-url] [![Build Status][travis-img]][travis-url] [![Gitter chat][gitter-img]][gitter-url]
 
 ## Introduction
